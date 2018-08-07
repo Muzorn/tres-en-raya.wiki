@@ -1,5 +1,7 @@
 Welcome to the tres-en-raya wiki!
 
+Ideas:
+* Mirar la última ficha puesta en BBDD para controlar/saber, sin necesidad de lógica compleja, qué ficha pone el jugador (si en el momento de poner toca un O o una X).
 Referencias:
 
 * http://www.aprendeaprogramar.com/mod/forum/discuss.php?d=1306.
