@@ -1,5 +1,8 @@
 Welcome to the tres-en-raya wiki!
 
+Cosas:
+* Siempre empieza un determinado tipo de ficha; de esta forma, es más sencillo controlar el próximo turno.
+
 Ideas:
 * Mirar la última ficha puesta en BBDD para controlar/saber, sin necesidad de lógica compleja, qué ficha pone el jugador (si en el momento de poner toca un O o una X).
 
