@@ -12,7 +12,7 @@ Consideraciones a futuro:
 * Persistencia de jugadores: que dos mismos jugadores puedan seguir jugando partidas.
 * Histórico de partidas jugadas por un mismo jugador (depende del punto anterior).
 
-Referencias:
+Referencias (no ha sido necesario consultar ninguna de ellas por ahora):
 
 * http://www.aprendeaprogramar.com/mod/forum/discuss.php?d=1306.
 * https://github.com/taikahessu/tic-tac-toe-php.
